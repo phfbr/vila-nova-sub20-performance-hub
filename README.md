@@ -115,6 +115,12 @@ vila-nova-sub20-performance-hub/
 
 Para preparar o ambiente Python, clone o repositório e instale as dependências:
 
+```bash
+git clone https://github.com/phfbr/vila-nova-sub20-performance-hub-.git
+cd vila-nova-sub20-performance-hub-
+python -m venv .venv
+```
+
 No Windows (PowerShell):
 
 ```powershell
@@ -132,25 +138,10 @@ python python/pipeline/21_auditoria_final.py
 
 A auditoria verifica a correspondência entre os eventos das partidas e os registros dos jogadores, contribuindo para a consistência das informações utilizadas no dashboard.
 
-Os scripts estão organizados em duas pastas:
+### Organização dos scripts
 
-```bash
-git clone https://github.com/phfbr/vila-nova-sub20-performance-hub-.git
-cd vila-nova-sub20-performance-hub-
-python -m venv .venv
-```
-
-No Windows (PowerShell):
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-```
-
-Os scripts estão organizados em duas pastas:
-
-- **`python/pipeline/`** — extração, tratamento, estruturação e auditoria dos dados.
-- **`python/exploracao/`** — investigação das fontes e testes utilizados durante o desenvolvimento.
+- **`python/pipeline/`**: extração, tratamento, estruturação e auditoria dos dados.
+- **`python/exploracao/`**: investigação das fontes e testes utilizados durante o desenvolvimento.
 
 Os arquivos CSV tratados estão disponíveis em `dados/tratados/` e podem ser utilizados para explorar os dados do projeto.
 
