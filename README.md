@@ -116,8 +116,8 @@ vila-nova-sub20-performance-hub/
 Para preparar o ambiente Python, clone o repositório e instale as dependências:
 
 ```bash
-git clone https://github.com/phfbr/vila-nova-sub20-performance-hub-.git
-cd vila-nova-sub20-performance-hub-
+git clone https://github.com/phfbr/vila-nova-sub20-performance-hub.git
+cd vila-nova-sub20-performance-hub
 python -m venv .venv
 ```
 
